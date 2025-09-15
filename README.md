@@ -1,99 +1,116 @@
-# TheChefkart Frontend Assignment
+TheChefkart Frontend Assignment
 
-This project is a frontend assignment built using **React.js**.  
-It replicates a dish selection flow with filters, search functionality, and an interactive bottom bar for selected dishes.
+This project is a React.js frontend assignment that simulates a dish selection interface with filters, search functionality, and an interactive bottom panel for managing selected dishes.
 
----
+🚀 Key Features
 
-## 🚀 Features
+Dynamic Dish Search: Quickly search for dishes by name.
 
-- **Dish Search**: Search dishes dynamically by name.  
-- **Filters**:
-  - Filter by Meal Type (Starter, Main Course, Dessert, Sides).  
-  - Toggle filters for **Veg** and **Non-Veg** dishes.  
-- **Dish Selection**:
-  - Add or remove dishes easily.  
-  - Count of selected dishes shown in real time.  
-- **Bottom Bar**:
-  - Displays total number of selected dishes.  
-  - Includes a **Continue** button (non-functional placeholder).  
-  - Expand/Collapse functionality with an up-arrow button.  
-- **Selected Dishes Panel**:
-  - Slide-up panel shows details of all selected dishes.  
-  - If no dish is selected, a friendly message is displayed.  
-- **Responsive UI**:
-  - User-friendly design optimized for smooth interactions.  
+Filtering Options:
 
----
+Filter dishes by Meal Type: Starter, Main Course, Dessert, Sides.
 
-## 🛠️ Tech Stack
+Toggle Veg or Non-Veg dishes.
 
-- **React.js** (Class Components)  
-- **JavaScript (ES6+)**  
-- **CSS** for styling  
-- **React Icons** for UI elements  
+Dish Selection:
 
----
+Add or remove dishes with a single click.
 
-## 📂 Project Structure
+Real-time counter updates the number of selected dishes.
 
+Bottom Panel:
+
+Shows the total count of selected dishes.
+
+Includes a Continue button as a placeholder.
+
+Expandable/collapsible with an arrow toggle.
+
+Selected Dishes Overview:
+
+Slide-up panel displays details of all selected dishes.
+
+Shows a friendly message if no dishes are selected.
+
+Responsive Design:
+
+Mobile-friendly layout with smooth interactions.
+
+🛠️ Technologies Used
+
+React.js (Class Components)
+
+JavaScript (ES6+)
+
+CSS for styling
+
+React Icons for visual elements
+
+📂 Project Structure
 TheChefkart_FrontendAssignment/
 │── src/
-│ ├── components/
-│ │ ├── DishMenuComponent/ # Main DishMenu UI
-│ │ ├── DishListComponent/ # Dish listing
-│ │ └── DishType.component/ # Meal type tabs
-│ │ ├── DishCardComponent
-│ │ └── IngredientModalComponent
-│ ├── data/
-│ │ └── mockDishes.js # Mock dish data
-│ ├── App.js
-│ └── index.js
-│ └── ...Other files
+│   ├── components/
+│   │   ├── DishMenuComponent/      # Main dish selection interface
+│   │   ├── DishListComponent/      # Lists all dishes
+│   │   ├── DishType.component/     # Meal type filter tabs
+│   │   ├── DishCardComponent/      # Individual dish card
+│   │   └── IngredientModalComponent # Popup for dish ingredients
+│   ├── data/
+│   │   └── mockDishes.js           # Sample dish data
+│   ├── App.js
+│   └── index.js
 │── public/
 │── package.json
 │── README.md
 
+▶️ How to Run the Project
 
----
+Clone the repository
 
-## ▶️ Getting Started
-
-### 1. Clone the repository
-```bash
 git clone <repository-url>
 
-2. Navigate into the project folder
+
+Go into the project folder
+
 cd TheChefkart_FrontendAssignment
 
-3. Install dependencies
+
+Install dependencies
+
 npm install
 
-4. Start the development server
+
+Start the development server
+
 npm start
-The app will run at http://localhost:3000/ (or the port specified in terminal).
 
-Future Enhancements
-Add a search bar to quickly find dishes by name.
 
-Implement category-based filters (e.g., Breakfast, Lunch, Dinner).
+The app will be available at http://localhost:3000
+.
 
-Integrate a backend API for fetching real-time dishes and user selections.
+🔮 Future Improvements
 
-Improve animations and transitions for smoother UI.
+Add a search bar to quickly filter dishes by name.
+
+Implement category-based filters like Breakfast, Lunch, or Dinner.
+
+Integrate with a backend to fetch live dish data and manage selections.
+
+Enhance animations and transitions for a smoother experience.
 
 📌 Notes
 
-This project uses mock data only (no backend integration).
+This project uses mock data and has no backend integration.
 
-Continue button does not navigate but can be extended for further flows.
+The Continue button is currently non-functional but can be extended later.
 
-Designed as a frontend-only assignment.
+Focused on frontend development and interactive UI design.
 
 👨‍💻 Author
 
 Sala Naga Siva Vinay
 Frontend Developer | React.js Enthusiast
 
-Conclusion
-This assignment demonstrates the use of React components, state management, conditional rendering, and responsive UI design. The app provides a practical dish selection experience with intuitive interactions and a clean interface.
+📝 Summary
+
+This assignment showcases the use of React components, state management, conditional rendering, and responsive UI design. It offers an intuitive dish selection experience with a clean and interactive interface.
