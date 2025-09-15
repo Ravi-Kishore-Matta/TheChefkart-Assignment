@@ -1,0 +1,53 @@
+/* Container */
+.select-btns-conatiner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+
+/* Buttons */
+.type-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: #f4f4f4;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Active (selected tab) */
+.type-btn.active {
+  background: #ff6600;
+  color: #fff;
+  font-weight: 600;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Badges */
+.badge {
+  background: #fff;
+  color: #ff6600;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  line-height: 1;
+}
+
+/* When active, invert badge */
+.type-btn.active .badge {
+  background: #fff;
+  color: #ff6600;
+}
